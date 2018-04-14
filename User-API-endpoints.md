@@ -4,8 +4,11 @@ Note that the module exports an Express Router object so you can prefix the API 
 
 ## Create a user
 URL suffix: /
+
 Method: POST
+
 Request body example:
+
 `
 {
 	"data":{
@@ -15,7 +18,9 @@ Request body example:
 	}
 }
 `
+
 Response example:
+
 `
 {
     "result": {
